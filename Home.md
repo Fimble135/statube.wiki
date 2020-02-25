@@ -1,10 +1,9 @@
 statubeの開発環境構築手順
 
 ## 基本環境
-python3.6
+python3.6以上
 
-別バージョンのpythonになっている方はpyenvで3.6に合わせてください
-
+例
 ```
 $ python -V
 Python 3.6.0
@@ -18,8 +17,13 @@ $ python3 -m venv myvenv
 
 ### 実行
 
+Linux, MacOS
 ```
 $ source myvenv/bin/activate
+```
+Windows
+```
+first\Scripts\activate.bat
 ```
 
 ### Djangoをインストール
